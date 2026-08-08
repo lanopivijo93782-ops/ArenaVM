@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- terminal / V glyph -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,44 L28,54 L40,64 L44,60 L36,54 L44,48 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,64 L68,64 L68,58 L48,58 Z" />
+    <path
+        android:fillColor="#9BE7FF"
+        android:pathData="M62,40 L56,40 L56,68 L62,68 Z" />
+</vector>

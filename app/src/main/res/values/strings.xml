@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ArenaVM</string>
+    <string name="create_vm">Создать ВМ</string>
+    <string name="console">Консоль ВМ</string>
+    <string name="no_vms">Нет виртуальных машин.\nНажмите «+», чтобы создать.</string>
+    <string name="new_vm">Новая виртуальная машина</string>
+    <string name="vm_name">Имя ВМ</string>
+    <string name="vm_name_hint">Например: Debian 12</string>
+    <string name="pick_iso">Выбрать ISO-образ (Linux-дистрибутив)</string>
+    <string name="iso_selected">ISO выбран</string>
+    <string name="ram_mb">Память, МБ</string>
+    <string name="cores">Ядра CPU</string>
+    <string name="disk_gb">Размер диска, ГБ</string>
+    <string name="create">Создать</string>
+    <string name="create_and_boot">Создать и запустить</string>
+    <string name="start">Запустить</string>
+    <string name="stop">Остановить</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_confirm">Удалить ВМ «%1$s» и её диск?</string>
+    <string name="running">Работает</string>
+    <string name="stopped">Остановлена</string>
+    <string name="status">Статус</string>
+    <string name="accel_note">Аппаратное ускорение недоступно (нет root/KVM). Используется программная эмуляция QEMU TCG — запуск ВМ будет медленным, это нормально.</string>
+    <string name="toast_no_qemu">Бинарник QEMU не найден в ресурсах приложения.\nСоберите через scripts/build-qemu-android.sh и пересоберите APK.</string>
+    <string name="connect_vnc">Подключение к дисплею…</string>
+    <string name="touch_hint">Перетаскивание — мышь. Двойной тап — клик.</string>
+</resources>
